@@ -1,4 +1,10 @@
-computer science student, software engineer & AI enthusiast
+![Kurapika’s hand and chains beside a scarlet eye in monochrome ASCII-style art](./kurapika.png)
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF0000&color:FFF)](mailto:abrxu@yahoo.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF0000&color:FFF)](https://www.linkedin.com/in/joao-gabreu/)
+**joão abreu** · software engineer / ai engineer
+
+`work` PagBank<br>
+`research` Bridging Contexts · Newcastle University × UFRGS<br>
+`building` Fô, Tailnote, Sona<br>
+`exploring` autonomous agents, applied AI, developer tools
+
+[linkedin](https://www.linkedin.com/in/joao-gabreu/) · [email](mailto:abrxu@yahoo.com)
